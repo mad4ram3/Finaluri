@@ -20,6 +20,10 @@ h3{
     left: 30px;
 }
 
+.About-h3{
+    margin-right: 25px;
+}
+
 p{
     max-width: 1000px;
     width: 80%;
@@ -51,7 +55,6 @@ li{
 }
 
 .Big{
-    width: 400px;
     height: auto;
 }
 
@@ -78,20 +81,62 @@ li{
     margin-bottom: 130px;
 }
 
+@media screen and (max-width: 1400px){
+    .About-p{
+        left: 175px;
+        width: auto;
+        margin-right: 0;
+    }
+
+}
+
 @media screen and (max-width: 1000px){
     .About-Main2{
         flex-wrap: wrap;
         flex-direction: column;
+    }
+
+    .Imgs1-Texts{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    ul{
+        left: 0;
+        margin-right: 0;
+        text-align: center;
+        font-size: 20px;
+    }
+
+    p{
+        font-size: 20px;
+    }
+
+    h1{
+        font-size: 50px;
+    }
+
+    .About-p{
+        left: 0;
     }
 }
 
 @media screen and (max-width: 420px){
     h1{
         max-width: 290px;
-        font-size: 45px;
+        font-size: 40px;
     }
-    .Big{
-        width: 300px ;
+
+    .About-h3{
+        font-size: 30px;
+    }
+
+    p{
+        font-size: 18px;
+    }
+
+    ul{
+        font-size: 18px;
     }
 }
 

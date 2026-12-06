@@ -32,7 +32,7 @@
     position: relative;
     left: 20px;
     left: 20px;
-    width: 400px;
+    width: 200px;
     height: 70px;
 }
 
@@ -48,8 +48,10 @@
     position: relative;
     gap: 20px;
     top: 22px;
-    width: 1090px;
-    height: 40px;
+    min-width: 1090px;
+    min-height: 40px;
+    width: 100%;
+    height: auto;
 }
 
 a{
@@ -57,6 +59,7 @@ a{
     font-family: sans-serif;
     color: black;
     font-size: 25px;
+    margin-left: 25px;
 }
 
 a:hover{
@@ -67,8 +70,7 @@ a:hover{
     position: relative;
     display: flex;
     align-items: center;
-    left: 170px ;
-    top: 4px;
+    top: 5px;
     width: 160px;
     height: 60px;
 }
@@ -91,14 +93,12 @@ a:hover{
     justify-content: center;
     background-color: #D7D3CA;
     width: 100%;
-    height: 150px;
+    min-height: 150px;
+    height: auto;
 }
 
 .Footer-p{
     text-align: center;
-    width: 300px;
-    max-height: 100px;
-    left: 0;
     font-size: 25px;
 }
 
@@ -107,13 +107,30 @@ a:hover{
     gap: 20px;
     background-color: #D7D3CA;
     width: 100%;
-    height: 50px;
+    min-height: 50px;
+    height: auto;
 }
 
 .Navbar{
-    width: 250px;
-    height: 40px;
+    min-width: 250px;
+    min-height: 40px;
+    height: auto;
     display: none;
+}
+
+.form-control{
+    display: none;
+}
+
+.btn-solid{
+    display: none;
+}
+
+.navbar-nav{
+    top: 0;
+    margin-right: 0;
+    display: flex;
+    align-items: center;
 }
 
 .menu-item{
@@ -126,55 +143,22 @@ a:hover{
 
 .navbar-toggler-icon{
     position: relative;
-    top: 10px;
+    top: 15px;
     color: black;
+    left: 150px;
 }
 
-@media screen and (max-width: 1850px) {
-    .Header-Buttons{
-        width: 1000px;
-    }
+.Footer-p{
+    left: 0;
+    margin-right: 0;
+
 }
 
-@media screen and (max-width: 1770px) {
-    .Header-Buttons{
-        width: 900px;
-    }
-}
+@media screen and (max-width: 1430px) {
 
-@media screen and (max-width: 1660px) {
     .Header-Buttons{
-        width: 800px;
-    }
-}
-
-@media screen and (max-width: 1560px) {
-    .Header-Buttons{
-        width: 700px;
-    }
-}
-
-@media screen and (max-width: 1460px) {
-    .Header-Buttons{
-        width: 600px;
-    }
-}
-
-@media screen and (max-width: 1360px) {
-    .Header-Buttons{
-        width: 500px;
-    }
-}
-
-@media screen and (max-width: 1260px) {
-    .Header-Buttons{
-        width: 400px;
-    }
-}
-
-@media screen and (max-width: 1160px) {
-    .Header-Buttons{
-        width: 300px;
+        min-width: 1px;
+        max-width: 1090px;
     }
 }
 
@@ -194,21 +178,51 @@ a:hover{
     .Header-User{
         display: none;
     }
+
+    .Header-img{
+        max-width: 800px;
+        height: auto;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 600px){
+    .Footer-Main2{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .fA1{
+        margin-left: 0;
+        margin-bottom: 10px;
+        font-size: 20px;
+    }
+
+    .Footer-p{
+        font-size: 23px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
 }
 
 @media screen and (max-width: 500px) {
-    .Header-img{
-        width: 1000px;
-    }
-
     .fA1{
         font-size: 20px;
     }
 }
 
-@media screen and (max-width: 400px){
-    .fA1{
-        font-size: 12px;
+@media screen and (max-width: 460px){
+    .Header-img{
+        display: none;
+    }
+
+    .Inline{
+        display: flex;
+        align-items: center;
+        overflow-x: hidden;
+    }
+
+    .navbar-toggler-icon{
+        left: 105px;
     }
 }
-

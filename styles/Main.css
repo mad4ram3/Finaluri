@@ -6,6 +6,10 @@
     src: url(/fonts/Merriweather-Italic-VariableFont_opsz\,wdth\,wght.ttf);
 }
 
+html,body{
+    overflow-x: hidden;
+}
+
 .Main{
     display: flex;
     flex-wrap: wrap;
@@ -39,8 +43,9 @@
     flex-wrap: wrap;
     gap: 20px;
     position: relative;
-    width: 880px;
-    height: 400px;
+    width: 100%;
+    min-height: 400px;
+    height: auto;
 }
 
 h1{
@@ -50,7 +55,7 @@ h1{
     left: 30px;
     font-family: 'Headerh2';
     font-size: 75px;
-    max-width: 800px;
+    margin-right: 35px;
 }
 
 p{
@@ -60,7 +65,7 @@ p{
     left: 30px;
     font-family: sans-serif;
     font-size: 25px;
-    width: 600px;
+    margin-right: 35px;
 }
 
 .Main-Schedule1{
@@ -80,6 +85,7 @@ p{
     color: white;
     font-family: sans-serif;
     font-size: 22px;
+    margin-left: 0;
 }
 
 .Scene2{
@@ -114,13 +120,12 @@ p{
 }
 
 .p2{
-    padding-right: 35px;
     width: auto; 
 }
 
 .Scene2-schedule{
     position: relative;
-    bottom: -70px;
+    bottom: 200px;
     left: 30px;
     max-width: 400px;
     width: 100%;
@@ -133,7 +138,7 @@ p{
     display: flex;
     gap: 10px;
     flex-direction: column;
-    width: 50%;
+    width: 100%;
     height: auto;
 }
 
@@ -227,6 +232,9 @@ h3{
 
 .Scene3-2{
     position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     top: 500px;
     width: 50%;
     height: 55%;
@@ -235,10 +243,8 @@ h3{
 .Scene3-p{
     font-size: 35px;
     top: 250px;
-    left: 250px;
-    max-width: 440px;
-    width: auto;
     color: white;
+    left: 0;
 }
 
 ul{
@@ -246,9 +252,7 @@ ul{
     list-style: square;
     position: relative;
     top: 280px;
-    left: 250px;
-    max-width: 400px;
-    width: 100%;
+    margin-right: 80px;
     font-size: 32px;
     color: white;
 }
@@ -273,13 +277,15 @@ ul{
     display: flex;
     justify-content: center;
     width: 100%;
-    height: 300px;
+    min-height: 200px;
+    height: auto;
 }
 
 .Scene4-h1{
     font-size: 100px;
-    max-width: 755px;
     text-align: center;
+    margin-right: 0;
+    left: 0;
 }
 
 .Scene4-Main-Div{
@@ -294,17 +300,15 @@ ul{
     background-color: #D7D3CA;
     width: 35%;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .Scene4-h3{
     position: relative;
     top: 30px;
-    left: 30px;
     font-size: 30px;
-}
-
-.Scene4-p{
-    max-width: 420px;
 }
 
 .Scene4-imgs{
@@ -346,6 +350,7 @@ ul{
 .c1{
     display: flex;
     justify-content: center;
+    overflow: hidden;
 }
 
 .img1{
@@ -361,24 +366,38 @@ ul{
 }
 
 
-@media screen and (max-width: 1710px) {
-    .Main-h1{
-        max-width: 700px;
-    }
-}
-
-@media screen and (max-width: 1600px){
-
-}
-
-@media screen and (max-width: 1420px){
-    .Scene3-2{
-        right: 200px;
+@media screen and (max-width: 1400px) {
+    .Scene4-Main-Div{
+        flex-direction: column;
+        align-items: center;
     }
 
-    .Scene4-p{
-        max-width: 300px;
+    .Scene4-divs{
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 20px;
     }
+
+    .Scene4-imgs{
+        left: 0;
+        top: 60px;
+    }
+
+    .Scene4-h3{
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .Scene4-Header{
+        min-height: 150px;
+    }
+
+    .Scene4-h1{
+        font-size: 45px;
+    }
+
 }
 
 @media screen and (max-width: 1350px){
@@ -398,17 +417,12 @@ ul{
     .Main-img1{
         flex-wrap: wrap;
     }
-    .Main-h1{
-        max-width: 800px;
-    }
 
     .Scene2-texts{
         width: 100%;
     }
 
     .Scene2-imgs{
-        width: 100%;
-        height: auto;
         min-height: 1000px;
     }
 
@@ -426,63 +440,107 @@ ul{
     }
 
     .Carousel{
-        width: 99%;
+        width: 95%;
         margin-left: 5px;
+    }
+
+    .Scene2-schedule{
+        bottom: -70px;
     }
 }
 
-@media screen and (max-width: 1010px){
-    .Scene2-img-lil{
-        width: 111%;
-        right: 100px;
-    }
-    
+@media screen and (max-width: 1010px){    
     .Scene2imsgs{
         top: 75px;
         left: 178px;
     }
 
-    .Scene3-2{
-        right: 400px;
+    .Scene4-p{
+         font-size: 17px;
+         text-align: center;
+         margin-left: 10px;
+         margin-right: 10px;
+         left: 0;
     }
 
-    .Scene4-p{
-        max-width: 200px;
+    .Scene2-img-texts{
+        left: 30%;
+        top: 65px;
     }
 }
+
+@media screen and (max-width: 800px){
+    .C1h1{
+        font-size: 70px;
+    }
+
+    .C2h3{
+        font-size: 30px;
+    }
+}
+
 
 @media screen and (max-width: 760px){
     .C1h1{
         font-size: 60px;
     }
 
-    .Scene2-img-texts{
-        left: 25%;
-    }
-
-    .Scene4-Main-Div{
+    .Scene2-img-lil{
         flex-direction: column;
         align-items: center;
     }
-        
-    .Scene4-p{
-        display: none;
+
+    .Scene2-img-texts{
+        left: 0;
+        top: 100px;
     }
 
-    .Scene4-divs{
+    .Scene2-pTexts{
+        text-align: center;
+        padding-bottom: 175px;
+        padding-right: 0;
+        margin-right: 0;
+        font-size: 15px;
+    }
+
+    .C2h3{
+        text-align: center;
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .Scene2imsgs{
+        left: 0;
+    }
+
+    .Scene3-2{
         width: 90%;
+        height: 50%;
+        top: 0;
+        margin-left: 20px;
     }
 
-    .Scene4-imgs{
-        left: 45px;
-        top: 60px;
+    .Scene3-p{
+        font-size: 25px;
+        text-align: center;
+        margin-right: 0;
+    }
+
+    .Scene3-ul{
+        text-align: center;
+        margin-right: 0;
+        font-size: 23px;
+    }
+
+    .Scene3-Texts{
+        flex-direction: column;
     }
 
 }
 
 @media screen and (max-width: 650px){
     .C1h1{
-        max-width: 560px;
+        font-size: 60px;
     }
     
     .C1p1{
@@ -490,70 +548,72 @@ ul{
         max-width: 450px;
     }
 
-    .Scene2-img-lil{
-        flex-direction: column;
-    }
-
     .H1-S2{
         font-size: 63px;
         margin-right: 25px;
+
     }
 
     .Scene2-img-texts{
         top: 90px;
     }
 
-    .Scene2-pTexts{
-        padding-bottom: 200px;
-    }
-
-    .C2h3{
-        font-size: 33px;
-    }
-
     .Scene3-h1{
-        font-size: 45px;
+        font-size: 35px;
     }
 
-    .Scene3-2{
-        right: 85%;
-        top: 200px;
-    }
-
-    .Scene4-h1{
-        font-size: 70px;
-        padding-right: 50px;
-    }
 }
 
 @media screen and (max-width: 520px){
+    .C1h1{
+        font-size: 50px;
+    }
+
     .C1p1{
         max-width: 250px;
     }
 
-    .Scene2-img-texts{
-        left: 50%;
-    }
-
     .Scene4-imgs{
         left: -30px;
+    }
+
+    .Scene2-p{
+        font-size: 20px;
+    }
+
+    .Scene2-schedule{
+        width: 80%;
+        left: 53px;
+    }
+
+    .apoints{
+        font-size: 20px;
     }
 }
 
 @media screen and (max-width: 480px){
     .H1-S2{
         font-size: 54px;
+        top: 10px;
     }
     
     .Scene2-schedule{
         width: 55%;
         max-height: 80px;
     }
+
+    .Scene3-p{
+        font-size: 20px;
+    }
+
+    .Scene3-ul{
+        font-size: 18px;
+    }
 }
 
 @media screen and (max-width: 440px){
     .C1h1{
-        font-size: 40px;
+        font-size: 30px;
     }
 
     .Main-Schedule1{
@@ -570,21 +630,12 @@ ul{
 
     .H1-S2{
         font-size: 33px;
-        font-weight: bolder;
     }
 }
 
 @media screen and (max-width: 340px){
     .Scene2-texts{
-        min-height: 620px;
-    }
-
-    .Scene2imsgs{
-        left: 120px;
-    }
-
-    .Scene3-2{
-        right: 134%;
+        min-height: 500px;
     }
 
     .Scene4-imgs{

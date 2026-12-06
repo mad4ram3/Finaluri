@@ -1,0 +1,298 @@
+.Calendar-Main{
+    background-color: #F0EEEA;
+    display: flex;
+    justify-content: center;
+    overflow-x: hidden;
+    width: 100%;
+    height: auto;
+}
+
+.C-Main-2{
+    width: calc(100% - 50px);
+    height: auto;
+    min-height: 1000px;
+    border: 1px dashed black;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 15px;
+}
+
+.C-Schedule{
+    width: 100%;
+    min-height: 150px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+}
+
+a{
+    margin-top: 20px;
+}
+
+h3{
+    position: relative;
+    left: 30px;
+}
+
+.C-Schedule-p{
+    top: 20px;
+}
+
+.C-Calendar{
+    width: 85%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    min-height: 450px;
+    gap: 100px;
+}
+
+.Date-time{
+    width: 100%;
+    min-height: 15%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 375px;
+}
+
+.Main-Calendar{
+    width: 35%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 60%;
+}
+
+.Cal-Header{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    max-height: 20%;
+}
+
+.Cal-Header-p{
+    top: 0;
+    margin-right: 0;
+}
+
+.Cal-Grid{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);;
+    width: 100%;
+    height: auto;
+    min-height: 40%;
+    margin-left: 40px;
+    gap: 10px;
+}
+
+.Special-button{
+    user-select: none;
+    opacity: 0;
+}
+
+.Grid-p{
+    opacity: 0.5;
+    font-size: 15px;
+}
+
+button{
+    position: relative;
+    top: 55px;
+    left: 20px;
+    max-width: 50px;
+    min-height: 50px;
+    width: 100%;
+    height: auto;
+    background-color: transparent;
+    color: black;
+    border: none;
+}
+
+button:hover{
+    border: 1px solid black;
+}
+
+.Main-Button{
+    background-color: black;
+    color: white;
+}
+
+.Cal-Av{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.Av-Buttons{
+    max-width: 130px;
+}
+
+.sp-btt{
+    color: white;
+    background-color: black;
+}
+
+.M-C-2{
+    width: 35%;
+    height: auto;
+}
+
+.Cal-2-p{
+    top: 0;
+    margin-right: 0;
+    left: 100px;
+}
+
+.Submit-Cal{
+    width: 15%;
+    height: auto;
+}
+
+.Submit-C-p{
+    top: 0;
+    margin-right: 0;
+}
+
+.Submit-C-p2{
+font-size: 15px;
+    margin-right: 0;
+}
+
+.Next-Button{
+    max-width: 225px;
+    background-color: black;
+}
+
+.White{
+    color: white;
+    margin-left: 0;
+    font-size: 15px;
+}
+
+@media screen and (max-width: 1550px){
+    .C-Calendar{
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .C-Main-2{
+        min-height: 1550px;
+    }
+
+    .Cal-Grid{
+        width: 100%;
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .Cal-2-Header{
+        width: 100%;
+        height: auto;
+    }
+
+    .Cal-Av{
+        width: 100% ;
+        height: auto;
+    }
+
+    .Main-Calendar{
+        width: 60%;
+    }
+
+    .Submit-Cal{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 40px;
+    }
+
+    button{
+        left: 0;
+    }
+
+    p{
+        left: 0;
+        text-align: center;
+        margin-right: 5px;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+
+    .Submit-C-p{
+        margin-right: 5px;
+    }
+
+    .Submit-C-p2{
+        margin-right: 5px;
+    }
+
+    .Cal-2-p{
+        left: 0;
+        font-size: 20px;
+    }
+
+    h3{
+        left: 0;
+        text-align: center;
+        font-size: 25px;
+    }
+
+    .C-Schedule-p{
+        margin-right: 5px;
+        margin-left: 5px;
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 1200px){
+    .Cal-Av{
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .C-Main-2{
+        min-height: 1700px;
+    }
+
+    .Main-Calendar{
+        width: 70%;
+    }
+}
+
+@media screen and (max-width: 700px){
+    .Cal-Av{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .C-Main-2{
+        min-height: 1900px;
+    }
+
+    .Date-time{
+        flex-direction: column;
+        gap: 30px;
+
+    }
+
+    .Next-Button{
+        width: 200px;
+    }
+
+    .M-C-2{
+        width: 80%;
+    }
+
+    .Main-Calendar{
+        width: 100%;
+    }
+
+    .Cal-Grid{
+        width: 80%;
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
